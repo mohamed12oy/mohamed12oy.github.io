@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Sherif — Cybersecurity Researcher & Aspiring Computer Scientist</title>
+  <meta name="description" content="Academic and cybersecurity research portfolio of Mohamed Sherif. Independent vulnerability researcher, developer, and Fall 2028 CS applicant." />
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            canvas: '#0B0F17',
+            surface: '#111827',
+            border: 'rgba(148, 163, 184, 0.14)',
+            accent: '#10B981',
+            accentAlt: '#38BDF8',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-canvas text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 relative overflow-x-hidden">
+
+  <!-- Subtle Background Grid & Ambient Glow -->
+  <div class="fixed inset-0 bg-grid pointer-events-none z-0"></div>
+  <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-emerald-500/5 blur-[120px] rounded-full pointer-events-none z-0"></div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/70 bg-canvas/80 backdrop-blur-md">
+    <nav class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center font-mono text-emerald-400 text-sm font-semibold group-hover:bg-emerald-500/20 transition-colors">
+          MS
+        </span>
+        <span class="font-semibold text-slate-100 tracking-tight">Mohamed Sherif</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center gap-7 text-sm text-slate-400">
+        <a href="#about" class="hover:text-emerald-400 transition-colors">About</a>
+        <a href="#projects" class="hover:text-emerald-400 transition-colors">Research & Projects</a>
+        <a href="#certifications" class="hover:text-emerald-400 transition-colors">Certifications</a>
+        <a href="#education" class="hover:text-emerald-400 transition-colors">Education</a>
+        <a href="#contact" class="px-3.5 py-1.5 rounded-lg border border-slate-700 text-slate-200 hover:border-emerald-500/60 hover:text-emerald-400 transition-all">
+          Contact
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-400 hover:text-slate-100 hover:bg-slate-800/60 transition-colors">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800/70 bg-canvas/95 backdrop-blur-md px-5 py-4 space-y-3 text-sm">
+      <a href="#about" class="block text-slate-300 hover:text-emerald-400">About</a>
+      <a href="#projects" class="block text-slate-300 hover:text-emerald-400">Research & Projects</a>
+      <a href="#certifications" class="block text-slate-300 hover:text-emerald-400">Certifications</a>
+      <a href="#education" class="block text-slate-300 hover:text-emerald-400">Education</a>
+      <a href="#contact" class="block text-emerald-400 font-medium">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8">
+
+    <!-- 1. Hero Section -->
+    <section class="pt-16 pb-14 sm:pt-24 sm:pb-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-mono text-xs mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Fall 2028 Intake • North America CS & Cybersecurity
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-50 tracking-tight leading-[1.12]">
+          Mohamed Sherif
+        </h1>
+        <p class="mt-3 text-lg sm:text-xl font-medium text-sky-400 font-mono">
+          Independent Cybersecurity Researcher & Aspiring Computer Scientist
+        </p>
+
+        <p class="mt-6 text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Scientific-track student with a 99.5%+ cumulative average and hands-on experience in ethical web and mobile security research, Python scripting, and local AI workflows. Seeking admission and full financial aid for undergraduate Computer Science or Cybersecurity in North America, based in Al-Jahra, Kuwait.
+        </p>
+
+        <!-- Primary CTAs -->
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#projects" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold text-sm hover:bg-emerald-400 transition-colors shadow-lg shadow-emerald-500/15">
+            View Projects & Research
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </a>
+          <a href="./assets/Academic_Portfolio.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-700 bg-slate-900/60 text-slate-200 font-medium text-sm hover:border-sky-400/60 hover:text-sky-300 transition-colors">
+            <i data-lucide="file-text" class="w-4 h-4"></i>
+            Download Academic CV
+          </a>
+        </div>
+
+        <!-- Social / Research Links -->
+        <div class="mt-8 flex flex-wrap items-center gap-5 text-slate-400">
+          <a href="https://github.com/mohamed120y" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="flex items-center gap-1.5 text-sm hover:text-slate-100 transition-colors">
+            <i data-lucide="github" class="w-4 h-4"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="mailto:sherifmmd696@gmail.com" aria-label="Email" class="flex items-center gap-1.5 text-sm hover:text-slate-100 transition-colors">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Email</span>
+          </a>
+          <a href="https://hackenproof.com/hackers/m7mdx" target="_blank" rel="noopener noreferrer" aria-label="HackenProof" class="flex items-center gap-1.5 text-sm hover:text-emerald-400 transition-colors">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>HackenProof</span>
+          </a>
+          <a href="https://x.com/io_md0" target="_blank" rel="noopener noreferrer" aria-label="X" class="flex items-center gap-1.5 text-sm hover:text-slate-100 transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <span>X</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Highlights / Stats Bar -->
+      <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass-card p-5 rounded-xl">
+          <div class="font-mono text-2xl font-bold text-emerald-400">99.5%+</div>
+          <div class="mt-1 text-sm font-medium text-slate-200">Cumulative Academic Avg</div>
+          <div class="text-xs text-slate-400 mt-0.5">Scientific Track (~4.00 GPA Eq.)</div>
+        </div>
+        <div class="glass-card p-5 rounded-xl">
+          <div class="font-mono text-2xl font-bold text-sky-400">Cisco Certified</div>
+          <div class="mt-1 text-sm font-medium text-slate-200">Cybersecurity, AI & Python</div>
+          <div class="text-xs text-slate-400 mt-0.5">Networking Academy & Python Institute</div>
+        </div>
+        <div class="glass-card p-5 rounded-xl">
+          <div class="font-mono text-2xl font-bold text-emerald-400">Active</div>
+          <div class="mt-1 text-sm font-medium text-slate-200">Bug Bounty Researcher</div>
+          <div class="text-xs text-slate-400 mt-0.5">HackenProof & HackerOne</div>
+        </div>
+        <div class="glass-card p-5 rounded-xl">
+          <div class="font-mono text-2xl font-bold text-sky-400">Bilingual</div>
+          <div class="mt-1 text-sm font-medium text-slate-200">Arabic & English</div>
+          <div class="text-xs text-slate-400 mt-0.5">Native Arabic • Fluent (B2–C1)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About & Core Focus -->
+    <section id="about" class="py-16 border-t border-slate-800/70">
+      <div class="max-w-3xl mb-10">
+        <p class="font-mono text-xs text-emerald-400 uppercase tracking-widest mb-2">01 / About</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100">First-Principles Problem Solving</h2>
+        <p class="mt-4 text-slate-400 leading-relaxed">
+          My work sits at the intersection of analytical reasoning and practical systems engineering. What began with quantitative excellence in mathematics and physics—and hands-on experience managing digital commerce operations—naturally evolved into independent vulnerability research, browser and mobile application auditing, and automated developer workflows.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="glass-card p-6 rounded-xl">
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4">
+            <i data-lucide="shield" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-slate-100">Security Research</h3>
+          <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+            Web and API logic auditing, DOM-based XSS analysis, session and token entropy analysis, and Android dynamic testing across AOSP, ADB, and rooted emulators.
+          </p>
+        </div>
+
+        <div class="glass-card p-6 rounded-xl">
+          <div class="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 mb-4">
+            <i data-lucide="terminal" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-slate-100">Programming & Systems</h3>
+          <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+            Python, JavaScript, Node.js/Bun, Docker Compose, LiteLLM, Git/GitHub, and Linux/macOS CLI workflows including zsh and Homebrew.
+          </p>
+        </div>
+
+        <div class="glass-card p-6 rounded-xl">
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4">
+            <i data-lucide="network" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-slate-100">Automation & Networking</h3>
+          <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+            Tampermonkey userscripts, DevTools Console scripting, server-time synchronization, packet routing diagnostics, and structured peer mentorship.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Projects & Security Research -->
+    <section id="projects" class="py-16 border-t border-slate-800/70">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10">
+        <div>
+          <p class="font-mono text-xs text-emerald-400 uppercase tracking-widest mb-2">02 / Selected Work</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-100">Featured Projects & Research</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="filter-bar" class="flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-mono border transition-all">All</button>
+          <button data-filter="security" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono border transition-all">Security</button>
+          <button data-filter="development" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono border transition-all">Development</button>
+          <button data-filter="academics" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono border transition-all">Academics</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Card 1 -->
+        <article class="project-card glass-card p-6 rounded-xl flex flex-col justify-between" data-category="security">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                Security Research
+              </span>
+              <span class="font-mono text-xs text-slate-400 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                Active Researcher
+              </span>
+            </div>
+            <h3 class="text-lg font-semibold text-slate-100">Web & Mobile Bug Bounty Disclosures</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Independent vulnerability assessments across web endpoints, API flows, and Android applications (intent hijacking and shell injection surfaces) on HackenProof and HackerOne. Reported findings covering chat ID entropy and internal route analysis (rewarded bounty), plus DOM-based XSS vectors.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-2">
+              <span class="badge">DOM XSS</span>
+              <span class="badge">API Auditing</span>
+              <span class="badge">Android AOSP</span>
+              <span class="badge">ADB</span>
+            </div>
+            <a href="https://hackenproof.com/hackers/m7mdx" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-emerald-400 hover:text-emerald-300 underline underline-offset-4">
+              Profile →
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card glass-card p-6 rounded-xl flex flex-col justify-between" data-category="development security">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-400 border border-sky-500/20">
+                Systems & AI
+              </span>
+              <span class="font-mono text-xs text-slate-400">Active Stack</span>
+            </div>
+            <h3 class="text-lg font-semibold text-slate-100">Local AI Security & Coding Agent Workflows</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Built local automated coding and security agent pipelines using Docker Compose, Python, and LiteLLM, routing across open-weight and API-based language models for structured analysis and scripting.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="badge">Docker Compose</span>
+            <span class="badge">Python</span>
+            <span class="badge">LiteLLM</span>
+            <span class="badge">CLI</span>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card glass-card p-6 rounded-xl flex flex-col justify-between" data-category="development">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-400 border border-sky-500/20">
+                Development
+              </span>
+              <span class="font-mono text-xs text-slate-400">Tooling</span>
+            </div>
+            <h3 class="text-lg font-semibold text-slate-100">Browser Automation & Timestamp Synchronization Tools</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Developed JavaScript userscripts and Chrome/Brave DevTools Console scripts for deterministic web form workflows and server-time synchronization, improving repeatability and timing precision.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="badge">JavaScript</span>
+            <span class="badge">Tampermonkey</span>
+            <span class="badge">DevTools</span>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card glass-card p-6 rounded-xl flex flex-col justify-between" data-category="academics">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">
+                Academics
+              </span>
+              <span class="font-mono text-xs text-emerald-400">Ongoing</span>
+            </div>
+            <h3 class="text-lg font-semibold text-slate-100">Academic Peer Mentorship Program</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Ongoing volunteer tutoring in calculus, mechanics, and physics for secondary-track peers, focusing on structured problem solving and exam readiness.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="badge">Calculus</span>
+            <span class="badge">Mechanics</span>
+            <span class="badge">Physics</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Certifications & Verified Credentials -->
+    <section id="certifications" class="py-16 border-t border-slate-800/70">
+      <div class="mb-10">
+        <p class="font-mono text-xs text-emerald-400 uppercase tracking-widest mb-2">03 / Credentials</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100">Certifications & Verified Credentials</h2>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden divide-y divide-slate-800/80">
+        <!-- Cert 1 -->
+        <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-800/25 transition-colors">
+          <div>
+            <h3 class="text-base font-semibold text-slate-100">Introduction to Cybersecurity</h3>
+            <p class="text-sm text-slate-400 mt-1">Cisco Networking Academy</p>
+          </div>
+          <div class="flex items-center gap-3 font-mono text-xs text-slate-400">
+            <span class="px-2.5 py-1 rounded bg-slate-800/70 border border-slate-700/60">March 7, 2026</span>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-800/25 transition-colors">
+          <div>
+            <h3 class="text-base font-semibold text-slate-100">Introduction to Modern AI</h3>
+            <p class="text-sm text-slate-400 mt-1">Cisco Networking Academy</p>
+            <div class="mt-2 flex items-center gap-2 font-mono text-xs text-slate-400">
+              <span class="truncate max-w-[230px] sm:max-w-none">ID: c8fcff78-b362-4a6d-904c-2e478609269a</span>
+              <button type="button" data-copy="c8fcff78-b362-4a6d-904c-2e478609269a" class="copy-btn inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-800 hover:bg-emerald-500/20 hover:text-emerald-400 border border-slate-700 transition-colors" title="Copy Credential ID">
+                <i data-lucide="copy" class="w-3 h-3"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 font-mono text-xs text-slate-400 shrink-0">
+            <span class="px-2.5 py-1 rounded bg-slate-800/70 border border-slate-700/60">September 9, 2026</span>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-800/25 transition-colors">
+          <div>
+            <h3 class="text-base font-semibold text-slate-100">Python Essentials 1</h3>
+            <p class="text-sm text-slate-400 mt-1">Cisco Networking Academy & Python Institute</p>
+            <div class="mt-2 flex items-center gap-2 font-mono text-xs text-slate-400">
+              <span class="truncate max-w-[230px] sm:max-w-none">ID: 3302b1b1-b66e-407f-a089-63184f070695</span>
+              <button type="button" data-copy="3302b1b1-b66e-407f-a089-63184f070695" class="copy-btn inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-800 hover:bg-emerald-500/20 hover:text-emerald-400 border border-slate-700 transition-colors" title="Copy Credential ID">
+                <i data-lucide="copy" class="w-3 h-3"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 font-mono text-xs text-slate-400 shrink-0">
+            <span class="px-2.5 py-1 rounded bg-slate-800/70 border border-slate-700/60">September 9, 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Education & Honors -->
+    <section id="education" class="py-16 border-t border-slate-800/70">
+      <div class="mb-10">
+        <p class="font-mono text-xs text-emerald-400 uppercase tracking-widest mb-2">04 / Education</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100">Education & Honors</h2>
+      </div>
+
+      <div class="glass-card p-6 sm:p-8 rounded-xl border-l-2 border-l-emerald-500">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg sm:text-xl font-semibold text-slate-100">Al-Waha Secondary School for Boys</h3>
+            <p class="text-sm text-sky-400 font-medium mt-0.5">Kuwait Unified Secondary System — Scientific Track</p>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 self-start sm:self-auto">
+            Expected 2028
+          </span>
+        </div>
+
+        <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-400">
+          <div>
+            <span class="font-mono text-xs text-slate-300 uppercase tracking-wider">Academic Standing</span>
+            <p class="mt-1.5 leading-relaxed">
+              <strong class="text-emerald-400 font-semibold">99.5%+ Cumulative Average</strong> — Top of cohort (approx. 4.00 GPA equivalent).
+            </p>
+          </div>
+          <div>
+            <span class="font-mono text-xs text-slate-300 uppercase tracking-wider">Core Coursework & Languages</span>
+            <p class="mt-1.5 leading-relaxed">
+              Advanced Mathematics, Physics, Chemistry, Biology, Geology, Arabic, and English. Bilingual: Arabic (Native), English (Fluent / CEFR B2–C1).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact / Footer -->
+    <footer id="contact" class="py-16 border-t border-slate-800/70">
+      <div class="glass-card p-8 rounded-2xl text-center max-w-2xl mx-auto">
+        <p class="font-mono text-xs text-emerald-400 uppercase tracking-widest mb-3">05 / Get In Touch</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100">Admissions & Research Inquiries</h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-400 leading-relaxed">
+          Open to correspondence from admissions committees, scholarship boards, and security researchers regarding Fall 2028 CS/Cybersecurity intake or collaborative vulnerability research.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <a href="mailto:sherifmmd696@gmail.com" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold text-sm hover:bg-emerald-400 transition-colors">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            Send an Email
+          </a>
+          <button type="button" data-copy="sherifmmd696@gmail.com" class="copy-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-700 bg-slate-900/60 text-slate-200 font-medium text-sm hover:border-sky-400/60 hover:text-sky-300 transition-colors">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-14 pt-6 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-mono">
+        <span>Built for GitHub Pages • © 2027 Mohamed Sherif</span>
+        <span>Al-Jahra, Kuwait • Fall 2028 Intake</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Subtle Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 px-4 py-2.5 rounded-lg bg-slate-900 border border-emerald-500/40 text-emerald-300 font-mono text-xs shadow-xl opacity-0 translate-y-2 pointer-events-none transition-all duration-200">
+    Copied to clipboard
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
